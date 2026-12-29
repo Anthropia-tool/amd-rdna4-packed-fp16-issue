@@ -1,0 +1,24 @@
+Reduced.cso inputA.bin WARP 1414:8c
+  y errors 0, z errors 0, total 0/4352
+Reduced.cso inputB.bin WARP 1414:8c
+  y errors 0, z errors 0, total 0/4352
+Full.cso inputA.bin WARP 1414:8c
+  y errors 0, z errors 0, total 0/8192
+Full.cso inputB.bin WARP 1414:8c
+  y errors 0, z errors 0, total 0/8192
+Loop.cso inputA.bin WARP 1414:8c
+  y errors 0, z errors 0, total 0/8192
+Loop.cso inputB.bin WARP 1414:8c
+  y errors 0, z errors 0, total 0/8192
+NoOpt.cso inputA.bin WARP 1414:8c
+  y errors 0, z errors 0, total 0/8192
+NoOpt.cso inputB.bin WARP 1414:8c
+  y errors 0, z errors 0, total 0/8192
+Strict.cso inputA.bin WARP 1414:8c
+  y errors 0, z errors 0, total 0/8192
+Strict.cso inputB.bin WARP 1414:8c
+  y errors 0, z errors 0, total 0/8192
+SM610.cso inputA.bin WARP 1414:8c
+  y errors 0, z errors 0, total 0/8192
+SM610.cso inputB.bin WARP 1414:8c
+  y errors 0, z errors 0, total 0/8192
