@@ -1,0 +1,52 @@
+Reduced.cso inputA.bin GPU 1002:7590
+  first: vector 0 y[8] expected 3 got -1 x[3]=-2
+  y errors 204, z errors 119, total 323/4352
+  vectors matching y[8] = reference + 2*x[3]: 256/256
+[DevDriver] Initializing WinKmIoCtlDevice with driver file "\\.\AmdLog" FAILED: ERROR_ACCESS_DENIED
+Reduced.cso inputB.bin GPU 1002:7590
+  first: vector 0 y[8] expected -1 got -3 x[3]=-1
+  y errors 209, z errors 123, total 332/4352
+  vectors matching y[8] = reference + 2*x[3]: 256/256
+[DevDriver] Initializing WinKmIoCtlDevice with driver file "\\.\AmdLog" FAILED: ERROR_ACCESS_DENIED
+Full.cso inputA.bin GPU 1002:7590
+  first: vector 0 y[8] expected 3 got -1 x[3]=-2
+  y errors 204, z errors 1071, total 1275/8192
+  vectors matching y[8] = reference + 2*x[3]: 256/256
+[DevDriver] Initializing WinKmIoCtlDevice with driver file "\\.\AmdLog" FAILED: ERROR_ACCESS_DENIED
+Full.cso inputB.bin GPU 1002:7590
+  first: vector 0 y[8] expected -1 got -3 x[3]=-1
+  y errors 209, z errors 1107, total 1316/8192
+  vectors matching y[8] = reference + 2*x[3]: 256/256
+[DevDriver] Initializing WinKmIoCtlDevice with driver file "\\.\AmdLog" FAILED: ERROR_ACCESS_DENIED
+Loop.cso inputA.bin GPU 1002:7590
+  y errors 0, z errors 0, total 0/8192
+[DevDriver] Initializing WinKmIoCtlDevice with driver file "\\.\AmdLog" FAILED: ERROR_ACCESS_DENIED
+Loop.cso inputB.bin GPU 1002:7590
+  y errors 0, z errors 0, total 0/8192
+[DevDriver] Initializing WinKmIoCtlDevice with driver file "\\.\AmdLog" FAILED: ERROR_ACCESS_DENIED
+NoOpt.cso inputA.bin GPU 1002:7590
+  y errors 0, z errors 0, total 0/8192
+[DevDriver] Initializing WinKmIoCtlDevice with driver file "\\.\AmdLog" FAILED: ERROR_ACCESS_DENIED
+NoOpt.cso inputB.bin GPU 1002:7590
+  y errors 0, z errors 0, total 0/8192
+[DevDriver] Initializing WinKmIoCtlDevice with driver file "\\.\AmdLog" FAILED: ERROR_ACCESS_DENIED
+Strict.cso inputA.bin GPU 1002:7590
+  first: vector 0 y[8] expected 3 got -1 x[3]=-2
+  y errors 204, z errors 1071, total 1275/8192
+  vectors matching y[8] = reference + 2*x[3]: 256/256
+[DevDriver] Initializing WinKmIoCtlDevice with driver file "\\.\AmdLog" FAILED: ERROR_ACCESS_DENIED
+Strict.cso inputB.bin GPU 1002:7590
+  first: vector 0 y[8] expected -1 got -3 x[3]=-1
+  y errors 209, z errors 1107, total 1316/8192
+  vectors matching y[8] = reference + 2*x[3]: 256/256
+[DevDriver] Initializing WinKmIoCtlDevice with driver file "\\.\AmdLog" FAILED: ERROR_ACCESS_DENIED
+SM610.cso inputA.bin GPU 1002:7590
+  first: vector 0 y[8] expected 3 got -1 x[3]=-2
+  y errors 204, z errors 1071, total 1275/8192
+  vectors matching y[8] = reference + 2*x[3]: 256/256
+[DevDriver] Initializing WinKmIoCtlDevice with driver file "\\.\AmdLog" FAILED: ERROR_ACCESS_DENIED
+SM610.cso inputB.bin GPU 1002:7590
+  first: vector 0 y[8] expected -1 got -3 x[3]=-1
+  y errors 209, z errors 1107, total 1316/8192
+  vectors matching y[8] = reference + 2*x[3]: 256/256
+[DevDriver] Initializing WinKmIoCtlDevice with driver file "\\.\AmdLog" FAILED: ERROR_ACCESS_DENIED
